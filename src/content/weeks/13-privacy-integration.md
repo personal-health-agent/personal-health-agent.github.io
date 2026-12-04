@@ -3,6 +3,8 @@ week: 13
 date: "Dec 4"
 title: "Privacy, Safety, Ethics, Governance & Integration"
 objective: "Cover the privacy, safety, and bias rules around health data, try to break each other's agents, then wire your own system together end to end."
+slidesUrl: "https://github.com/personal-health-agent/binf4070-2026/blob/main/week-13/slides-13.pdf"
+labUrl: "https://github.com/personal-health-agent/binf4070-2026/blob/main/week-13/lab-13.ipynb"
 assessment: "Quiz 2 (in class)"
 readings:
   - { title: "Dissecting racial bias in an algorithm used to manage population health", authors: "Obermeyer et al.", venue: "Science", year: 2019, link: "https://doi.org/10.1126/science.aax2342" }
