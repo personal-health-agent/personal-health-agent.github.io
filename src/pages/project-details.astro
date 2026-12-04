@@ -32,11 +32,6 @@ const anchorOf = (slug: string) => slug.replace(/^\d+-/, '');
       </p>
     </header>
 
-    <div style="background: var(--highlight); border-left: 3px solid var(--link); border-radius: 4px; padding: 0.75rem 1rem; margin-bottom: 1.5rem; font-size: 0.9375rem; color: var(--text-muted);">
-      Anything marked <em>tentative</em> is still being finalized and may shift before the term begins.
-      What is announced in class is authoritative.
-    </div>
-
     <nav aria-label="Page sections" class="small" style="margin-bottom: 2rem;">
       {sections.map((s, i) => (
         <Fragment>

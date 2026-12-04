@@ -19,7 +19,7 @@ highlights:
   - "Teams are mixed by design: students with CS strengths paired with students with health, informatics, and design strengths."
   - "Each week adds one block: data sources, storage, retrieval, agents, interface."
   - "Every week is grounded in real health data, not toy problems with made-up answers."
-  - "The course ends with a poster and demo showcase; we plan to invite guests from industry, academia, and health AI practice."
+  - "At the December 11 showcase at the Data Science Institute (DSI), visitors can try the assistants and ask teams about their work."
 ---
 
-Your watch knows your heart rate. Your doctor knows your medications. Your phone knows what you ate yesterday. None of these systems talk to each other, and there is no good way for a patient (or a clinician) to ask a question that spans them. In this course you build one of the agents that could change that: what it needs to know about health data, how it reasons over that data with LLMs, and how to put it in front of a real person without making things worse. Each week you add one piece, and your team ends the term with a working prototype you demo at a poster showcase.
+Your watch knows your heart rate. Your doctor knows your medications. Your phone knows what you ate yesterday. None of these systems talk to each other, and there is no good way for a patient (or a clinician) to ask a question that spans them. In this course you build one of the agents that could change that: what it needs to know about health data, how it reasons over that data with LLMs, and how to put it in front of a real person without making things worse. Each week you add one piece, and your team ends the term with a working prototype you demonstrate live at DSI.

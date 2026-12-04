@@ -1,19 +1,18 @@
 ---
-title: "Part 3 — Final demo (Week 14 · Dec 11)"
+title: "Part 3 — Final showcase and submissions"
 order: 4
 ---
 
-The term ends with a poster-and-demo showcase: each team gives a one-minute lightning pitch, then the room breaks into rotating poster and demo stations. We plan to invite guests from industry, academia, and health AI practice. You will have rehearsed all of it at the Week 13 integration checkpoint and mock demo.
+### Friday, Dec 11 · Live showcase at the Data Science Institute (DSI)
 
-**The lightning pitch** has one goal: make people walk to your station. One minute covers the problem, the user, and the single most compelling thing your assistant does. Rehearse it out loud — a minute is shorter than it reads.
+Bring a laptop to DSI. Your team will host a station where visitors can try the system and ask questions. A second laptop lets more than one visitor try the project at a time. No poster is required.
 
-**The demo** is where a health AI system earns or loses trust, so demo honestly: show what the system actually does, label what is real data versus mocked, and claim no clinical authority the system does not have. Live demos fail at showcases; a team with a recorded fallback loses thirty seconds, a team without one loses the demo.
+- **First 90 minutes** · Groups 11, 17, 13, 10, 16, and 15 host while the other six groups visit.
+- **Second 90 minutes** · Groups 7, 3, 9, 2, 6, and 5 host while the first six groups visit.
 
-Checklist:
+Team members can take turns visiting other stations during their hosting round. You may open your round with an ungraded one-minute lightning pitch, with or without slides. The shared slide deck is on CourseWorks. We grade the presentation and live demo at your station. There is no separate demo upload.
 
-- A working system behind the demo (**implementation, 15%**)
-- A live demo, with a recorded fallback (**demo, 15%**)
-- A poster or visual summary, including your architecture diagram
-- A short technical writeup (**15%**): what you built and how it works, your safety and privacy stance, what you measured against the criteria from your proposal, what you learned and would build next — plus who did what, and each member's individual reflection (what I tried, what failed, what I learned, how I used AI). Due **Wednesday, Dec 16, 11:59 PM ET** (tentative), so you can write about what happened at the showcase.
+### Friday, December 18, 2026 · Code and technical write-up due by 11:59 PM ET
 
-The demo and the implementation behind it are graded separately: a slick walkthrough over hardcoded data will not carry a missing system, and a rough-edged demo of a genuinely working pipeline scores better than it feels.
+- **Implementation and code.** Submit a ZIP file containing your code and a README that explains how to run it. You may include a demo video.
+- **Technical write-up.** Describe what you would test and how you would measure success. Formal evaluation and empirical results are optional. Briefly identify what you would improve next and include each teammate’s own account of their contribution, what they learned, and how they used AI.
