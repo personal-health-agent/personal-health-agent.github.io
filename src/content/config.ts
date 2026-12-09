@@ -157,6 +157,7 @@ const weeks = defineCollection({
     assessment: z.string().optional(),
     slidesUrl: z.string().optional(),
     labUrl: z.string().optional(),
+    noLab: z.boolean().default(false),
     guestSpeaker: z.object({
       name: z.string(),
       path: z.string().startsWith('/'),

@@ -220,7 +220,12 @@ const tas = [
                     )}
                   </td>
                   <td class="col-lab">
-                    {w.data.labUrl && (w.data.labUrl.startsWith('/') ? (
+                    {w.data.noLab ? (
+                      <span class="meta" title="No lab session">
+                        <span aria-hidden="true">—</span>
+                        <span class="sr-only">No lab session</span>
+                      </span>
+                    ) : w.data.labUrl && (w.data.labUrl.startsWith('/') ? (
                       <a
                         href={withBase(w.data.labUrl)}
                         target="_blank"
